@@ -1,0 +1,10 @@
+# API response cache — large, regenerable, not needed for the site
+.cache/
+
+# Source photos of the physical book
+pokemon-cover.jpeg
+pokemon-1.jpeg
+
+# OS cruft
+.DS_Store
+cards.json
